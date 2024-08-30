@@ -12,4 +12,4 @@
 
  1. Create a [Key Travel](https://www.staffnet.manchester.ac.uk/finance/travel-expenses/travel/access-to-key-travel/) account
   using your UoM email.
- 2. Enable booking permissions. Send an email to Travel Helpdesk [(Travel.Helpdesk@manchester.ac.uk)](mailto:Travel.Helpdesk@manchester.ac.uk) asking to change your account to a registered booker. Your line manager must be CC'ed.
+ 2. To enable booking permissions, email Travel Helpdesk [(Travel.Helpdesk@manchester.ac.uk)](mailto:Travel.Helpdesk@manchester.ac.uk) asking to change your account to a registered booker. Your line manager must be CC'ed.
